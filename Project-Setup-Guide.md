@@ -8,7 +8,7 @@
 > 이는 MS Office 365처럼 web기반 엑셀 애플리케이션만 있는 경우는 불가능하며, 반드시 로컬에 설치된 엑셀 애플리케이션이 필요함을 의미합니다.
 
 
-# vs code 및 확장자
+# vs code 및 확장
 > 이 프로젝트는 파이썬 스크립트이므로 vs code 편집기를 이용하여 실행할 수 있어 미리 설치되어 있어야 합니다.   
 > 설치 방법은 Development-Environment-Setup(프로젝트-실행환경구축).md 문서를 참조하시길 바랍니다.
 > 또한 vs code에서 Jupyter Notebook 환경을 지원하기 위해 Python 확장자와 Jupyter 확장자를 설치하시길 바랍니다.   
